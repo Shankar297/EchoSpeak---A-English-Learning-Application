@@ -1,0 +1,72 @@
+[
+  {
+    "id": "achieve-first-lesson",
+    "title": "First Step to Fluency",
+    "description": "Complete your very first English shadowing lesson.",
+    "icon": "Footprints",
+    "category": "lessons",
+    "requiredCount": 1,
+    "unlocked": false,
+    "xpReward": 50
+  },
+  {
+    "id": "achieve-first-shadow",
+    "title": "Voice Unleashed",
+    "description": "Complete your first microphone audio shadowing exercise.",
+    "icon": "Mic",
+    "category": "shadow",
+    "requiredCount": 1,
+    "unlocked": false,
+    "xpReward": 50
+  },
+  {
+    "id": "achieve-streak-3",
+    "title": "3-Day Consistency",
+    "description": "Maintain a 3-day speaking streak.",
+    "icon": "Flame",
+    "category": "streak",
+    "requiredCount": 3,
+    "unlocked": false,
+    "xpReward": 100
+  },
+  {
+    "id": "achieve-streak-7",
+    "title": "7-Day Speaking Warrior",
+    "description": "Maintain a 7-day speaking streak without skipping.",
+    "icon": "Zap",
+    "category": "streak",
+    "requiredCount": 7,
+    "unlocked": false,
+    "xpReward": 250
+  },
+  {
+    "id": "achieve-xp-500",
+    "title": "XP Master",
+    "description": "Earn 500 total XP points across exercises.",
+    "icon": "Trophy",
+    "category": "xp",
+    "requiredCount": 500,
+    "unlocked": false,
+    "xpReward": 150
+  },
+  {
+    "id": "achieve-perfect-lesson",
+    "title": "Flawless Performance",
+    "description": "Complete a lesson with 100% accuracy without losing hearts.",
+    "icon": "Sparkles",
+    "category": "mastery",
+    "requiredCount": 1,
+    "unlocked": false,
+    "xpReward": 100
+  },
+  {
+    "id": "achieve-vocab-10",
+    "title": "Vocabulary Collector",
+    "description": "Learn and master 10 essential vocabulary words.",
+    "icon": "BookOpen",
+    "category": "vocabulary",
+    "requiredCount": 10,
+    "unlocked": false,
+    "xpReward": 100
+  }
+]

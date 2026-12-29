@@ -1,0 +1,38 @@
+{
+  "date": "2026-08-14",
+  "title": "Daily Speaking Mission",
+  "description": "Complete today's 3 daily targets to claim a +100 XP bonus!",
+  "bonusXp": 100,
+  "missions": [
+    {
+      "id": "mission-1",
+      "title": "Shadow 5 Sentences",
+      "description": "Repeat 5 English sentences aloud in shadowing mode.",
+      "type": "shadow_sentences",
+      "targetCount": 5,
+      "currentCount": 0,
+      "completed": false,
+      "xpReward": 30
+    },
+    {
+      "id": "mission-2",
+      "title": "Learn 3 Vocabulary Words",
+      "description": "Master 3 new words inside real contextual sentences.",
+      "type": "learn_words",
+      "targetCount": 3,
+      "currentCount": 0,
+      "completed": false,
+      "xpReward": 30
+    },
+    {
+      "id": "mission-3",
+      "title": "Complete 1 Full Lesson",
+      "description": "Finish any lesson on your learning path map.",
+      "type": "complete_lesson",
+      "targetCount": 1,
+      "currentCount": 0,
+      "completed": false,
+      "xpReward": 40
+    }
+  ]
+}

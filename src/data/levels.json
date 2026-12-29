@@ -1,0 +1,42 @@
+[
+  {
+    "code": "A1",
+    "name": "Beginner",
+    "description": "Essential English for daily greetings, introductions, and basic routines.",
+    "iconName": "Sprout",
+    "badgeColor": "from-emerald-500 to-teal-600",
+    "order": 1
+  },
+  {
+    "code": "A2",
+    "name": "Elementary",
+    "description": "Express opinions, describe daily experiences, shopping, and travel.",
+    "iconName": "MessageSquare",
+    "badgeColor": "from-cyan-500 to-blue-600",
+    "order": 2
+  },
+  {
+    "code": "B1",
+    "name": "Intermediate",
+    "description": "Fluid workplace communication, storytelling, and natural phrasing.",
+    "iconName": "Zap",
+    "badgeColor": "from-indigo-500 to-purple-600",
+    "order": 3
+  },
+  {
+    "code": "B2",
+    "name": "Upper-Intermediate",
+    "description": "Professional speaking, persuasive discussion, and complex topics.",
+    "iconName": "Flame",
+    "badgeColor": "from-purple-500 to-pink-600",
+    "order": 4
+  },
+  {
+    "code": "C1",
+    "name": "Advanced Master",
+    "description": "Native-like fluency, nuance, fast shadowing, and leadership speech.",
+    "iconName": "Crown",
+    "badgeColor": "from-amber-500 to-yellow-600",
+    "order": 5
+  }
+]

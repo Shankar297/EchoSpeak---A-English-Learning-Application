@@ -1,0 +1,42 @@
+[
+  {
+    "id": "course-a1",
+    "title": "A1 • Everyday Foundations",
+    "description": "Master essential daily sentences, greetings, and confident voice shadowing.",
+    "level": "A1",
+    "icon": "Sparkles",
+    "unitIds": ["unit-a1-1", "unit-a1-2"]
+  },
+  {
+    "id": "course-a2",
+    "title": "A2 • Conversational Flow",
+    "description": "Learn to speak without translating in your head and handle real conversations.",
+    "level": "A2",
+    "icon": "MessageCircle",
+    "unitIds": ["unit-a2-1", "unit-a2-2"]
+  },
+  {
+    "id": "course-b1",
+    "title": "B1 • Fluency & Rhythm",
+    "description": "Develop natural English rhythm, reduce awkward pauses, and express opinions.",
+    "level": "B1",
+    "icon": "Flame",
+    "unitIds": ["unit-b1-1"]
+  },
+  {
+    "id": "course-b2",
+    "title": "B2 • Professional & Persuasive",
+    "description": "Master workplace English, interview responses, and confident negotiation.",
+    "level": "B2",
+    "icon": "Briefcase",
+    "unitIds": ["unit-b2-1"]
+  },
+  {
+    "id": "course-c1",
+    "title": "C1 • Advanced Master Shadowing",
+    "description": "Fast-paced shadowing, advanced nuance, and effortless expression.",
+    "level": "C1",
+    "icon": "Trophy",
+    "unitIds": ["unit-c1-1"]
+  }
+]

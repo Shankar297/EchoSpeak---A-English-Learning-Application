@@ -1,0 +1,72 @@
+[
+  {
+    "id": "unit-a1-1",
+    "courseId": "course-a1",
+    "title": "Greetings & Personal Mindset",
+    "description": "Start speaking out loud and build instant speaking confidence.",
+    "order": 1,
+    "icon": "Sun",
+    "color": "emerald",
+    "lessonIds": ["lesson-a1-001", "lesson-a1-002", "lesson-a1-003"]
+  },
+  {
+    "id": "unit-a1-2",
+    "courseId": "course-a1",
+    "title": "Daily Routine & Life",
+    "description": "Describe your morning, coffee, and daily actions.",
+    "order": 2,
+    "icon": "Coffee",
+    "color": "teal",
+    "lessonIds": ["lesson-a1-004"]
+  },
+  {
+    "id": "unit-a2-1",
+    "courseId": "course-a2",
+    "title": "Shopping & Travel",
+    "description": "Real life dialogues in shops, cafes, and airports.",
+    "order": 1,
+    "icon": "Compass",
+    "color": "cyan",
+    "lessonIds": ["lesson-a2-001", "lesson-a2-002"]
+  },
+  {
+    "id": "unit-a2-2",
+    "courseId": "course-a2",
+    "title": "Expressing Opinions",
+    "description": "Stop saying just 'It is good'—use rich descriptions.",
+    "order": 2,
+    "icon": "Lightbulb",
+    "color": "blue",
+    "lessonIds": ["lesson-a2-003"]
+  },
+  {
+    "id": "unit-b1-1",
+    "courseId": "course-b1",
+    "title": "Eliminate Pauses & Speed Up",
+    "description": "Use pause-fillers and train fast thinking.",
+    "order": 1,
+    "icon": "Zap",
+    "color": "purple",
+    "lessonIds": ["lesson-b1-001", "lesson-b1-002"]
+  },
+  {
+    "id": "unit-b2-1",
+    "courseId": "course-b2",
+    "title": "Job Interview Mastery",
+    "description": "Answer tough interview questions with poise and impact.",
+    "order": 1,
+    "icon": "Award",
+    "color": "pink",
+    "lessonIds": ["lesson-b2-001"]
+  },
+  {
+    "id": "unit-c1-1",
+    "courseId": "course-c1",
+    "title": "Master Shadowing & Nuance",
+    "description": "High-velocity shadowing with emotion and cadence.",
+    "order": 1,
+    "icon": "Crown",
+    "color": "amber",
+    "lessonIds": ["lesson-c1-001"]
+  }
+]

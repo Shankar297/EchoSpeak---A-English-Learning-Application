@@ -1,0 +1,271 @@
+[
+  {
+    "id": "ex-a1-101",
+    "lessonId": "lesson-a1-001",
+    "type": "listen",
+    "instruction": "Listen carefully to the sentence. Focus on pronunciation.",
+    "sentenceId": "sent-101",
+    "text": "Hello, my name is Alex and I am learning English every day.",
+    "phoneticText": "/həˈloʊ maɪ neɪm ɪz ˈælɪks ænd aɪ æm ˈlɜːrnɪŋ ˈɪŋɡlɪʃ ˈɛvri deɪ/",
+    "slowSpeedAvailable": true,
+    "xpValue": 10
+  },
+  {
+    "id": "ex-a1-102",
+    "lessonId": "lesson-a1-001",
+    "type": "shadow",
+    "instruction": "Repeat out loud right after the speaker finishes.",
+    "sentenceId": "sent-102",
+    "text": "I believe I can speak English confidently.",
+    "phoneticText": "/aɪ bɪˈliːv aɪ kæn spiːk ˈɪŋɡlɪʃ ˈkɑːnfɪdəntli/",
+    "mode": "echo",
+    "targetDurationSeconds": 4,
+    "xpValue": 15
+  },
+  {
+    "id": "ex-a1-103",
+    "lessonId": "lesson-a1-001",
+    "type": "multiple_choice",
+    "instruction": "Which sentence matches what you hear?",
+    "prompt": "Listen to the audio and select the correct sentence:",
+    "options": [
+      "I believe I can speak English confidently.",
+      "I believe I am speaking English poorly.",
+      "I think English is very hard to study.",
+      "I will stop learning English tomorrow."
+    ],
+    "correctOptionIndex": 0,
+    "explanation": "'I believe I can speak English confidently' is the affirmative mindset sentence.",
+    "xpValue": 10
+  },
+  {
+    "id": "ex-a1-104",
+    "lessonId": "lesson-a1-001",
+    "type": "fill_blank",
+    "instruction": "Complete the missing word in the sentence.",
+    "sentenceTemplate": "Practice makes me ___ every day.",
+    "missingWord": "better",
+    "options": ["better", "worse", "slower", "tired"],
+    "phoneticText": "/ˈpræktɪs meɪks miː ˈbɛtər ˈɛvri deɪ/",
+    "xpValue": 10
+  },
+  {
+    "id": "ex-a1-105",
+    "lessonId": "lesson-a1-001",
+    "type": "shadow",
+    "instruction": "FINAL CHALLENGE: Shadow this sentence while audio is playing!",
+    "sentenceId": "sent-103",
+    "text": "My journey starts today and I will never give up!",
+    "phoneticText": "/maɪ ˈdʒɜːrni stɑːrts təˈdeɪ ænd aɪ wɪl ˈnɛvər ɡɪv ʌp/",
+    "mode": "shadow",
+    "targetDurationSeconds": 5,
+    "xpValue": 20
+  },
+  {
+    "id": "ex-a1-201",
+    "lessonId": "lesson-a1-002",
+    "type": "listen",
+    "instruction": "Listen to the common greeting response.",
+    "sentenceId": "sent-104",
+    "text": "How are you doing today? I am doing great, thank you!",
+    "phoneticText": "/haʊ ɑːr juː ˈduːɪŋ təˈdeɪ? aɪ æm ˈduːɪŋ ɡreɪt θæŋk juː/",
+    "slowSpeedAvailable": true,
+    "xpValue": 10
+  },
+  {
+    "id": "ex-a1-202",
+    "lessonId": "lesson-a1-002",
+    "type": "vocabulary",
+    "instruction": "Master key vocabulary word.",
+    "vocabularyId": "vocab-103",
+    "word": "Confident",
+    "phonetic": "/ˈkɑːnfɪdənt/",
+    "meaning": "Feeling sure of yourself and your abilities.",
+    "exampleSentence": "She feels confident when speaking English aloud.",
+    "partOfSpeech": "adjective",
+    "xpValue": 15
+  },
+  {
+    "id": "ex-a1-203",
+    "lessonId": "lesson-a1-002",
+    "type": "shadow",
+    "instruction": "Hidden Transcript Challenge: Listen carefully and speak without looking at text!",
+    "sentenceId": "sent-105",
+    "text": "Nice to meet you. Have a wonderful day!",
+    "phoneticText": "/naɪs tuː miːt juː. hæv ə ˈwʌndərfəl deɪ/",
+    "mode": "hidden_transcript",
+    "targetDurationSeconds": 4,
+    "xpValue": 20
+  },
+  {
+    "id": "ex-a1-301",
+    "lessonId": "lesson-a1-003",
+    "type": "shadow",
+    "instruction": "Echo Shadowing: Repeat with strong confidence and emotion.",
+    "sentenceId": "sent-106",
+    "text": "I am not afraid of making mistakes anymore.",
+    "phoneticText": "/aɪ æm nɑːt əˈfreɪd əv ˈmeɪkɪŋ mɪˈsteɪks ˌɛniˈmɔːr/",
+    "mode": "echo",
+    "targetDurationSeconds": 5,
+    "xpValue": 15
+  },
+  {
+    "id": "ex-a1-302",
+    "lessonId": "lesson-a1-003",
+    "type": "fill_blank",
+    "instruction": "Fill in the blank.",
+    "sentenceTemplate": "My voice is getting more ___ every single day.",
+    "missingWord": "confident",
+    "options": ["confident", "silent", "scared", "quiet"],
+    "xpValue": 10
+  },
+  {
+    "id": "ex-a1-401",
+    "lessonId": "lesson-a1-004",
+    "type": "listen",
+    "instruction": "Listen to the morning routine description.",
+    "sentenceId": "sent-107",
+    "text": "I wake up early, drink a glass of water, and start my morning routine.",
+    "slowSpeedAvailable": true,
+    "xpValue": 10
+  },
+  {
+    "id": "ex-a1-402",
+    "lessonId": "lesson-a1-004",
+    "type": "shadow",
+    "instruction": "Full Shadowing Challenge: Speak along with the speaker.",
+    "sentenceId": "sent-108",
+    "text": "I practice speaking for ten minutes every morning before breakfast.",
+    "mode": "challenge",
+    "targetDurationSeconds": 6,
+    "xpValue": 25
+  },
+  {
+    "id": "ex-a2-101",
+    "lessonId": "lesson-a2-001",
+    "type": "conversation",
+    "instruction": "Roleplay: You are ordering coffee at a cafe.",
+    "title": "At the Local Cafe",
+    "userRole": "Customer",
+    "dialogue": [
+      {
+        "speaker": "Barista",
+        "avatar": "☕",
+        "text": "Good morning! What can I get started for you today?",
+        "isUserTurn": false
+      },
+      {
+        "speaker": "Customer (You)",
+        "avatar": "🗣️",
+        "text": "Hi! Can I please get a large iced cappuccino to go?",
+        "isUserTurn": true
+      },
+      {
+        "speaker": "Barista",
+        "avatar": "☕",
+        "text": "Sure thing! Would you like whole milk or oat milk with that?",
+        "isUserTurn": false
+      },
+      {
+        "speaker": "Customer (You)",
+        "avatar": "🗣️",
+        "text": "Oat milk, please. How much is that altogether?",
+        "isUserTurn": true
+      }
+    ],
+    "xpValue": 25
+  },
+  {
+    "id": "ex-a2-102",
+    "lessonId": "lesson-a2-001",
+    "type": "shadow",
+    "instruction": "Shadow this polite customer request.",
+    "sentenceId": "sent-201",
+    "text": "Could I please get a hot latte and a blueberry muffin?",
+    "mode": "shadow",
+    "targetDurationSeconds": 5,
+    "xpValue": 15
+  },
+  {
+    "id": "ex-a2-201",
+    "lessonId": "lesson-a2-002",
+    "type": "shadow",
+    "instruction": "Direction Shadowing: Practice clear, articulate directions.",
+    "sentenceId": "sent-202",
+    "text": "Excuse me, do you know the way to the central train station?",
+    "mode": "echo",
+    "targetDurationSeconds": 5,
+    "xpValue": 15
+  },
+  {
+    "id": "ex-a2-301",
+    "lessonId": "lesson-a2-003",
+    "type": "shadow",
+    "instruction": "Use the 4-step framework: Item, Feeling, Detail, Opinion.",
+    "sentenceId": "sent-203",
+    "text": "This is my room. It is small but very cozy, and I love reading here.",
+    "mode": "shadow",
+    "targetDurationSeconds": 6,
+    "xpValue": 20
+  },
+  {
+    "id": "ex-b1-101",
+    "lessonId": "lesson-b1-001",
+    "type": "shadow",
+    "instruction": "Pause Filler Practice: Repeat using 'Well, let me think about that.'",
+    "sentenceId": "sent-301",
+    "text": "Well, to be honest, I think that is a really good idea.",
+    "mode": "echo",
+    "targetDurationSeconds": 5,
+    "xpValue": 20
+  },
+  {
+    "id": "ex-b1-102",
+    "lessonId": "lesson-b1-001",
+    "type": "multiple_choice",
+    "instruction": "Choose the best pause filler when asked a difficult question.",
+    "prompt": "What should you say when you need 3 seconds to gather your thoughts?",
+    "options": [
+      "Let me think about that for a second.",
+      "Umm... uhh... I don't know anything...",
+      "Stop asking me questions right now.",
+      "Silence (saying nothing at all for 10 seconds)."
+    ],
+    "correctOptionIndex": 0,
+    "explanation": "'Let me think about that for a second' keeps the conversation active while you process.",
+    "xpValue": 15
+  },
+  {
+    "id": "ex-b1-201",
+    "lessonId": "lesson-b1-002",
+    "type": "shadow",
+    "instruction": "Fast Shadowing: Eliminate mental translation and match native cadence.",
+    "sentenceId": "sent-302",
+    "text": "I focus on small daily wins instead of worrying about the big goal.",
+    "mode": "shadow",
+    "targetDurationSeconds": 5,
+    "xpValue": 20
+  },
+  {
+    "id": "ex-b2-101",
+    "lessonId": "lesson-b2-001",
+    "type": "shadow",
+    "instruction": "Professional Pitch: Shadow your interview introduction with authority.",
+    "sentenceId": "sent-401",
+    "text": "I bring strong problem-solving skills and a passion for continuous growth.",
+    "mode": "challenge",
+    "targetDurationSeconds": 6,
+    "xpValue": 30
+  },
+  {
+    "id": "ex-c1-101",
+    "lessonId": "lesson-c1-001",
+    "type": "shadow",
+    "instruction": "Master C1 Shadowing: High velocity, full emphasis, zero hesitation.",
+    "sentenceId": "sent-501",
+    "text": "Fluency is not the absence of effort; it is the courage to speak through the struggle.",
+    "mode": "shadow",
+    "targetDurationSeconds": 7,
+    "xpValue": 35
+  }
+]

@@ -1,0 +1,83 @@
+[
+  {
+    "id": "sent-101",
+    "text": "Hello, my name is Alex and I am learning English every day.",
+    "translation": "Hello, my name is Alex and I learn English every day.",
+    "phonetic": "/həˈloʊ maɪ neɪm ɪz ˈælɪks ænd aɪ æm ˈlɜːrnɪŋ ˈɪŋɡlɪʃ ˈɛvri deɪ/",
+    "level": "A1",
+    "category": "Greetings",
+    "wordCount": 11
+  },
+  {
+    "id": "sent-102",
+    "text": "I believe I can speak English confidently.",
+    "translation": "I believe I can speak English with confidence.",
+    "phonetic": "/aɪ bɪˈliːv aɪ kæn spiːk ˈɪŋɡlɪʃ ˈkɑːnfɪdəntli/",
+    "level": "A1",
+    "category": "Mindset",
+    "wordCount": 7
+  },
+  {
+    "id": "sent-103",
+    "text": "My journey starts today and I will never give up!",
+    "translation": "My journey begins today and I will never give up!",
+    "phonetic": "/maɪ ˈdʒɜːrni stɑːrts təˈdeɪ ænd aɪ wɪl ˈnɛvər ɡɪv ʌp/",
+    "level": "A1",
+    "category": "Motivation",
+    "wordCount": 10
+  },
+  {
+    "id": "sent-104",
+    "text": "How are you doing today? I am doing great, thank you!",
+    "translation": "How are you doing today? I'm doing great, thank you!",
+    "phonetic": "/haʊ ɑːr juː ˈduːɪŋ təˈdeɪ? aɪ æm ˈduːɪŋ ɡreɪt θæŋk juː/",
+    "level": "A1",
+    "category": "Greetings",
+    "wordCount": 11
+  },
+  {
+    "id": "sent-105",
+    "text": "Nice to meet you. Have a wonderful day!",
+    "translation": "Pleased to meet you. Have a great day!",
+    "phonetic": "/naɪs tuː miːt juː. hæv ə ˈwʌndərfəl deɪ/",
+    "level": "A1",
+    "category": "Greetings",
+    "wordCount": 8
+  },
+  {
+    "id": "sent-201",
+    "text": "Could I please get a hot latte and a blueberry muffin?",
+    "translation": "Could I have a hot coffee and a blueberry muffin please?",
+    "phonetic": "/kʊd aɪ pliːz ɡɛt ə hɑːt ˈlɑːteɪ ænd ə ˈbluːˌbɛri ˈmʌfɪn/",
+    "level": "A2",
+    "category": "Cafe & Dining",
+    "wordCount": 11
+  },
+  {
+    "id": "sent-301",
+    "text": "Well, to be honest, I think that is a really good idea.",
+    "translation": "Well, to be frank, I think that's a very good idea.",
+    "phonetic": "/wɛl tuː biː ˈɑːnɪst aɪ θɪŋk ðæt ɪz ə ˈriːəli ɡʊd aɪˈdiːə/",
+    "level": "B1",
+    "category": "Fluency Fillers",
+    "wordCount": 12
+  },
+  {
+    "id": "sent-401",
+    "text": "I bring strong problem-solving skills and a passion for continuous growth.",
+    "translation": "I bring strong problem-solving skills and passion for ongoing improvement.",
+    "phonetic": "/aɪ brɪŋ strɔːŋ ˈprɑːbləm ˌsɑːlvɪŋ skɪlz ænd ə ˈpæʃn̩ fər kənˈtɪnjuəs ɡroʊθ/",
+    "level": "B2",
+    "category": "Workplace",
+    "wordCount": 11
+  },
+  {
+    "id": "sent-501",
+    "text": "Fluency is not the absence of effort; it is the courage to speak through the struggle.",
+    "translation": "Fluency comes from speaking with courage despite difficulty.",
+    "phonetic": "/ˈfluːənsi ɪz nɑːt ðə ˈæbsəns əv ˈɛfərt, ɪt ɪz ðə ˈkɜːrɪdʒ tuː spiːk θruː ðə ˈstrʌɡl̩/",
+    "level": "C1",
+    "category": "Mastery",
+    "wordCount": 15
+  }
+]
